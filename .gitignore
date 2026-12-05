@@ -1,0 +1,38 @@
+@'
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Secrets and local configuration
+.env
+.env.*
+.sf/
+
+# Datasets - keep out of GitHub
+/data/
+!/src/data/
+
+# Accidental nested clone
+TransferIQ/
+
+# Model artifacts - include only the final model
+models/*
+!models/transferiq_experiment_c.joblib
+
+# Reports - include selected evaluation summaries only
+reports/*
+!reports/experiment_c_final_metadata.json
+!reports/experiment_c_rolling_summary.csv
+!reports/experiment_c_rolling_by_date.csv
+!reports/experiment_c_calibration_metrics.csv
+!reports/experiment_c_validation_by_date.csv
+!reports/baseline_metrics.csv
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+'@ | Set-Content .gitignore

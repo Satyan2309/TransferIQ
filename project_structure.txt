@@ -1,0 +1,19 @@
+﻿TransferIQ/
+├── models/
+│   └── transferiq_experiment_c.joblib
+├── reports/
+│   ├── baseline_metrics.csv
+│   ├── experiment_c_calibration_metrics.csv
+│   ├── experiment_c_final_metadata.json
+│   ├── experiment_c_rolling_by_date.csv
+│   ├── experiment_c_rolling_summary.csv
+│   └── experiment_c_validation_by_date.csv
+├── src/
+│   ├── data/
+│   ├── evaluation/
+│   └── models/
+├── .gitignore
+├── Readme.md
+└── requirements.txt
+
+Datasets, local configuration, and virtual environments are excluded.
