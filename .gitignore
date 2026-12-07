@@ -1,4 +1,3 @@
-@'
 # Python
 venv/
 .venv/
@@ -9,6 +8,7 @@ __pycache__/
 # Secrets and local configuration
 .env
 .env.*
+!.env.example
 .sf/
 
 # Datasets - keep out of GitHub
@@ -31,8 +31,15 @@ reports/*
 !reports/experiment_c_validation_by_date.csv
 !reports/baseline_metrics.csv
 
+# Frontend build & dependencies
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.env*
+frontend/next-env.d.ts
+frontend/*.tsbuildinfo
+
 # OS/editor files
 .DS_Store
 Thumbs.db
 .vscode/
-'@ | Set-Content .gitignore
