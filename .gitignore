@@ -35,9 +35,16 @@ reports/*
 frontend/node_modules/
 frontend/.next/
 frontend/out/
+frontend/dist/
+frontend/.vinext/
+frontend/.cloudflare/
 frontend/.env*
 frontend/next-env.d.ts
 frontend/*.tsbuildinfo
+
+# Agent skills cache
+.agents/
+skills-lock.json
 
 # OS/editor files
 .DS_Store
