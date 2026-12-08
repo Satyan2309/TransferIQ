@@ -1,5 +1,6 @@
 
 import os
+import threading
 from contextlib import asynccontextmanager
 
 from dotenv import load_dotenv
@@ -13,9 +14,20 @@ from api.routes import analytics, auth, players, predictions, workspace
 load_dotenv()
 
 
+def _warmup_cache() -> None:
+    try:
+        from api.services.analytics_service import _get_scouting_df
+
+        _get_scouting_df()
+    except Exception:
+        pass
+
+
 @asynccontextmanager
 async def lifespan(_app: FastAPI):
     init_db()
+    if os.getenv("TRANSFERIQ_SKIP_WARMUP", "").lower() not in {"1", "true"}:
+        threading.Thread(target=_warmup_cache, daemon=True).start()
     yield
 
 

@@ -1,0 +1,31 @@
+.git/
+.gitignore
+.env
+.env.*
+.agents/
+.sf/
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+frontend/
+notebooks/
+src/
+TransferIQ/
+skills-lock.json
+
+# Keep only the final Experiment C model
+models/transferiq_baseline.joblib
+models/transferiq_relative_change.joblib
+
+# Keep only the 6 datasets required by api/services/
+data/processed/
+data/transferiq.db*
+data/.jwt_secret
+data/raw/transfermarkt/player_injuries/
+data/raw/transfermarkt/player_performances/
+data/raw/transfermarkt/transfer_history/
+data/interim/injury_events_excluded.csv
+data/interim/transfer_events_clean.csv
+data/interim/transfer_events_excluded.csv
+data/interim/valuation_snapshots.csv
