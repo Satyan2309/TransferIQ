@@ -8,7 +8,7 @@ from pathlib import Path
 ROOT_DIR = Path(__file__).resolve().parents[1]
 
 REQUIRED_FILES = [
-    ("Dockerfile", "Dockerfile"),
+    ("deploy/Dockerfile.hf", "Dockerfile"),
     (".dockerignore", ".dockerignore"),
     ("requirements.txt", "requirements.txt"),
     ("deploy/hf_space_README.md", "README.md"),
