@@ -151,7 +151,7 @@ function PlayerProfileContent() {
 
     void load();
     return () => controller.abort();
-  }, [playerId, invalidPlayerId, authLoading, user, executePrediction]);
+  }, [playerId, invalidPlayerId, authLoading, user?.id, executePrediction]);
 
   async function toggleWatchlist() {
     if (savingWatchlist) return;
