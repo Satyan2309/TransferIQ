@@ -24,7 +24,7 @@ def _download_file(base_url: str, relative_path: Path, token: str) -> None:
     target_path = DATA_DIR / relative_path
     target_path.parent.mkdir(parents=True, exist_ok=True)
 
-    url = f"{base_url}/data/{quote(relative_path.as_posix(), safe='/')}"
+    url = f"{base_url}/{quote(relative_path.as_posix(), safe='/')}"
     headers = {"User-Agent": "TransferIQ data loader"}
     if token:
         headers["Authorization"] = f"Bearer {token}"
